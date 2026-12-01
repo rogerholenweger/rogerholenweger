@@ -3,7 +3,7 @@
 Systems engineer in Bangkok, UTC+7. Full-time in Thailand from December 2026,
 or part-time async contract work for remote employers. Swiss national.
 
-Python since 2002, Java 2008-2012, Rust since 2025 by specification. Since 2025 I
+Python since 2002, Java 2008-2025, Rust since 2025 by specification. Since 2025 I
 have built data pipelines at the scale of tens of millions of records, trained
 graph-attention and neuroevolution models, and shipped one production service, on
 current tools: PyTorch, Weaviate, Memgraph, Haystack, DSPy, Rust, MCP.
@@ -17,8 +17,10 @@ ships.
 
 Four systems. One in production since October 2026; three stopped at a measured wall.
 
-**nanotoll** (July to October 2026, live since October 2026) - a Rust service that compresses LLM payloads at a fixed price per
-call, by mode. 17 crates, about 51,000 lines, 854 test functions, byte-identical
+**nanotoll** (July to October 2026, live since October 2026, docs at
+https://docs.nanotoll.dev) - a Rust service that compresses text on its way to an
+LLM - legal documents and source code excepted - at a fixed price per call, by
+mode. 17 crates, about 51,000 lines, 854 test functions, byte-identical
 output across six parallel worker profiles. Metered billing: HTTP 402 challenge,
 credit ledger in SQLite/WAL, USDC deposits on Base credited at 12 confirmations.
 Each request returns an Ed25519-signed receipt (20 fields in verified mode), so a caller can prove what
@@ -35,8 +37,9 @@ commentary. Stopped when the Postgres, Memgraph and Weaviate stores, configured 
 over 240 GB of RAM, still ran at 100% and the cost passed my budget.
 
 **KCE** (September to December 2025) - a due-diligence knowledge graph on Memgraph
-and Weaviate, built from GLEIF, ICIJ, OpenSanctions and Wikidata (over 13 million
-nodes), plus a DSPy crawler that extracted triplets from search results, with a
+and Weaviate, built from GLEIF, ICIJ, OpenSanctions and Wikidata (14.5 million
+nodes and 7 million edges), plus a DSPy crawler that extracted triplets from
+search results, with a
 priority queue choosing which entities to expand. A GNN scored entity risk, and a
 Haystack query engine turned questions into Cypher. Matching crawled entities to
 existing nodes with high confidence was not solved: embeddings and fuzzy matching
