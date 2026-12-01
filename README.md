@@ -85,7 +85,5 @@ pipelines, evaluation harnesses, graph work. On-site, hybrid or remote. Not a
 leadership role.
 
 For remote employers, part-time async contract work: 20-30 hours a week over three
-or four days. I invoice as an individual from Thailand, in USD.
-
-[roger.holenweger@proton.me](mailto:roger.holenweger@proton.me)
-[linkedin.com/in/roger-holenweger](https://www.linkedin.com/in/roger-holenweger)
+or four days. I invoice as an individual from Thailand, in USD. Write to
+[roger.holenweger@proton.me](mailto:roger.holenweger@proton.me).
